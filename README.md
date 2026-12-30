@@ -1,5 +1,7 @@
 # 🍽️ AI Restaurant & Menu Generator
 
+🚀 **[Try the Live App Here](https://restaurant-app-shark.streamlit.app/)**
+
 An interactive AI web application built with **LangChain** and **Streamlit** that generates a unique restaurant name and a curated emoji menu for any cuisine.
 
 ## ✨ Features
